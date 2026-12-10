@@ -226,10 +226,10 @@
   optionalDependencies:
     lmdb "3.5.6"
 
-"@angular/cdk@22.1.7":
-  version "22.1.7"
-  resolved "https://registry.yarnpkg.com/@angular/cdk/-/cdk-22.1.7.tgz#4f56317ca856ec91c2cdbc8441d86419fe70f5ac"
-  integrity sha512-TN4pPExBZ6ZbxWnfVb77M/0cL83eRY3qpHv/R9Y1KhkNXlxdocd0My7wiueWBBimYacSpBnfHrIRNmHgX7Pc4Q==
+"@angular/cdk@22.3.3":
+  version "22.3.3"
+  resolved "https://registry.yarnpkg.com/@angular/cdk/-/cdk-22.3.3.tgz#0daacff69a0e894fc42edc73b33a69d146df0a93"
+  integrity sha512-7wJ0hccQYXigO5Nn1nPoARM4hoArWpK7jkJj0lxhIwel9SIxRkoKDu5kP6u7O2kw8EKe5R4TFVvRFQ75H+hh6A==
   dependencies:
     parse5 "^8.0.0"
     tslib "^2.3.0"
@@ -303,10 +303,10 @@
   resolved "https://registry.yarnpkg.com/@angular/language-service/-/language-service-22.1.7.tgz#a79a7d0645b686fc299c8f1fd6974efe6775ffba"
   integrity sha512-6IAVLufu/F8VMzoLmCvH1fyzxUFZ9IJZWjGW/LI+aYlkL+3KGyo15uji8W/e6D6p++/9O5QBL89o67ydg14LsQ==
 
-"@angular/material@22.1.7":
-  version "22.1.7"
-  resolved "https://registry.yarnpkg.com/@angular/material/-/material-22.1.7.tgz#a0b47a62051815dea9607722e990cfcda2efabbc"
-  integrity sha512-mpe0lL6eDlN5AuXY7CP29SfKey7nVuHp4YhQijaq9orRFwsP3fSGrMU9BJjIRDOLWc8Zg9v/oa85E1CjNebXGg==
+"@angular/material@22.3.3":
+  version "22.3.3"
+  resolved "https://registry.yarnpkg.com/@angular/material/-/material-22.3.3.tgz#adae732b4bea413cc5ffe4c5cde0bc5975baa1ac"
+  integrity sha512-wdNnpMPqFynC0RROYLEZQCnrplUbqCfHWFb8JkrKKqsH+U34nb0bFBX2ZCa3Ii+WKHldUzCziXhrEipyg+4WRA==
   dependencies:
     tslib "^2.3.0"
 
